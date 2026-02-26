@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>JavaScript Callback</h2>
+    <script>
+        // Define a callback function
+        function greeting(name) {
+            alert(`Hello, ${name}`);
+        }
+ 
+        // Define the function that processes user input and takes a callback
+        function processUserInput(callback) {
+            const name = prompt("Please enter your name.");
+            callback(name);
+        }
+ 
+        // Call the function with the callback
+        processUserInput(greeting);
+ 
+    </script>
+ 
+</body>
+</html>
+ 
